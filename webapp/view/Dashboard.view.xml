@@ -125,7 +125,7 @@
                     <table:rowMode>
                         <rowmodes:Fixed
                             rowCount="6"
-                            rowContentHeight="50%"
+                            rowContentHeight="50"
                         />
                     </table:rowMode>
                     <table:extension>
